@@ -243,7 +243,7 @@ Refer to the repository files for the actual available artifacts.
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Project Team
 
 **Amr Mohamed**
 
@@ -252,6 +252,13 @@ Software Tester | Database Testing | SQL | MySQL | Jira
 🔗 **GitHub:** [AmrMohamed222](https://github.com/AmrMohamed222)
 
 🔗 **LinkedIn:** [Amr Mohamed](https://www.linkedin.com/in/amr-mohamed-46b303215)
+
+---
+### Sama Elhanafy
+
+🔗 **GitHub:** [SamaElhanafy](https://github.com/SamaElhanafy)
+
+🔗 **LinkedIn:** [Sama Elhanafy](https://www.linkedin.com/in/sama-elhanafy-a5564024b/)
 
 ---
 
